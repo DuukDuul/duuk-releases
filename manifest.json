@@ -12,16 +12,6 @@
                      "exe":  "duukcad.exe"
                  },
                  {
-                     "id":  "jmpy",
-                     "name":  "JMPy",
-                     "version":  "0.5.0",
-                     "tag":  "jmpy-v0.5.0",
-                     "asset":  "jmpy-0.5.0-win64.zip",
-                     "sha256":  "a724d0c40b0a0250baf13f0d34d23696dee6382c3173eefa695bffdc13fd679d",
-                     "size":  108830309,
-                     "exe":  "JMPy.exe"
-                 },
-                 {
                      "id":  "hub",
                      "name":  "Duuk Hub",
                      "version":  "0.1.3",
