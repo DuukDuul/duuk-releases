@@ -4,11 +4,11 @@
                  {
                      "id":  "duukcad",
                      "name":  "DuukCAD",
-                     "version":  "0.2.13",
-                     "tag":  "duukcad-v0.2.13",
-                     "asset":  "duukcad-0.2.13-win64.zip",
-                     "sha256":  "86924a12c5351c3ee97f91c8b1f85c1fcbdf2eb491161099df3a7c8ec0465014",
-                     "size":  42729033,
+                     "version":  "0.2.16",
+                     "tag":  "duukcad-v0.2.16",
+                     "asset":  "duukcad-0.2.16-win64.zip",
+                     "sha256":  "9f26d0bb491364d63717b16df3742defb74ee13f64c98098312578f29dc3fa41",
+                     "size":  43044420,
                      "exe":  "duukcad.exe"
                  },
                  {
